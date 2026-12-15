@@ -1,3 +1,3 @@
-module task_tracker
+module tasktracker
 
 go 1.25.0
