@@ -156,6 +156,20 @@ func TestListTasksByStatus(t *testing.T) {
 		}
 	})
 }
+func TestMarshalAndUnmarshal(t *testing.T) {
+	t.Run("testing marshal and unmarshal", func(t *testing.T) {
+		store, err := NewTaskStore("data.json")
+		if err != nil {
+			t.Fatalf("We dont have a data json file %q", err)
+		}
+
+		store.Load()
+		CreateTask(store, "Second")
+		store.Save()
+
+	})
+
+}
 
 func assertNoError(t testing.TB, err error) {
 	t.Helper()
