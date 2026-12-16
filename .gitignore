@@ -1,0 +1,4 @@
+# Ignore everything in the root except .gitignore and task_tracker/
+/*
+!.gitignore
+!/task_tracker/
