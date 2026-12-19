@@ -1,0 +1,10 @@
+{
+ "resolvedAddress": "تونس",
+ "timezone": "Africa/Tunis",
+ "description": "",
+ "currentConditions": {
+  "temp": 60.7,
+  "humidity": 63.2,
+  "conditions": "Partially cloudy"
+ }
+}
